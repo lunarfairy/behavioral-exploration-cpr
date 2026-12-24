@@ -261,8 +261,20 @@ def build_prl_fig2() -> None:
         ax_a.plot([0.0014, 0.0036], [asym_slow[idx], asym_slow[idx]], color=col, lw=1.30, ls=":", zorder=6)
         ax_a.plot([13.0, 34.0], [asym_fast[idx], asym_fast[idx]], color=col, lw=1.30, ls=":", zorder=6)
 
-    ax_a.text(0.0020, -4.65, r"$-\Delta R_-$" + "\n" + r"($T\!\to\!0^+$)", fontsize=4.8, color="#333333", ha="left", va="top")
-    ax_a.text(28.0, -4.55, r"$-\Delta x_-$" + "\n" + r"($T\!\to\!\infty$)", fontsize=4.8, color="#333333", ha="right", va="top")
+    ax_a.annotate(
+        r"$-\Delta R_-$" + "\n" + r"($T\!\to\!0^+$)",
+        xy=(0.0024, -2.25), xytext=(0.0020, -4.65),
+        fontsize=4.7, color="#333333", ha="left", va="top",
+        arrowprops=dict(arrowstyle="->", color="#555555", lw=0.60, shrinkA=1.0, shrinkB=1.5),
+        zorder=7,
+    )
+    ax_a.annotate(
+        r"$-\Delta x_-$" + "\n" + r"($T\!\to\!\infty$)",
+        xy=(22.0, -1.85), xytext=(28.0, -4.65),
+        fontsize=4.7, color="#333333", ha="right", va="top",
+        arrowprops=dict(arrowstyle="->", color="#555555", lw=0.60, shrinkA=1.0, shrinkB=1.5),
+        zorder=7,
+    )
     ax_a.text(2.4, 11.2, "Resonance gain\n" + r"($\Delta\mathcal{A}_\infty>0$)", fontsize=4.9, fontweight="bold", color="#144A5B", ha="center", va="center")
     ax_a.set_xlim(0.0015, 32.0)
     ax_a.set_ylim(-8.5, 13.8)
@@ -270,7 +282,7 @@ def build_prl_fig2() -> None:
     ax_a.set_xticklabels(["0.01", "0.1", "1", "10"])
     ax_a.set_yticks([-8, -4, 0, 4, 8, 12])
     ax_a.minorticks_off()
-    ax_a.set_xlabel(r"Resource growth rate $T$")
+    ax_a.set_xlabel("Eco\u2013social timescale ratio $T$")
     ax_a.set_ylabel(r"Basin gain $\Delta\mathcal{A}_\infty$ (pp)")
     ax_a.set_title(r"Double-boundary resonance ($\varepsilon=0.025$)", fontsize=6.9, fontweight="bold", pad=4.5)
     ax_a.legend(loc="lower center", bbox_to_anchor=(0.48, 0.015), fontsize=5.1, ncol=3, handlelength=1.25, columnspacing=0.75, frameon=True, facecolor="white", framealpha=0.92, edgecolor="none")
@@ -304,7 +316,7 @@ def build_prl_fig2() -> None:
     ax_b.set_yticklabels(["0.01", "0.1", "1", "10"])
     ax_b.minorticks_off()
     ax_b.set_xlabel(r"Cooperative exploration bias $p$")
-    ax_b.set_ylabel(r"Boundary renewal speed $T_\pm(p)$")
+    ax_b.set_ylabel(r"Boundary timescale ratio $T_\pm(p)$")
     ax_b.set_title(r"Resonance window $[T_-(p),T_+(p)]$", fontsize=6.9, fontweight="bold", pad=4.5)
     ax_b.legend(loc="lower left", bbox_to_anchor=(0.015, 0.015), fontsize=4.45, handlelength=1.25, labelspacing=0.13, frameon=True, facecolor="white", framealpha=0.92, edgecolor="none")
     _style_box(ax_b)
@@ -716,7 +728,7 @@ def build_sm_fig4() -> None:
     ax_a.set_yticklabels(["0.05", "0.1", "0.2", "0.5", "1.0", "2.0"])
     ax_a.minorticks_off()
     ax_a.set_xlabel(r"Exploration rate $\varepsilon$")
-    ax_a.set_ylabel(r"Resource growth rate $T$")
+    ax_a.set_ylabel("Eco\u2013social timescale ratio $T$")
     ax_a.set_title(r"2D basin gain map $\Delta\mathcal{A}_\infty(\varepsilon,T)$: III'", fontsize=7.2, fontweight="bold", pad=4.5)
     _style_box(ax_a)
     _panel_tag(ax_a, "a", x_off=-0.16)
