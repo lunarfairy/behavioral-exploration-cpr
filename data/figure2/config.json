@@ -1,0 +1,141 @@
+{
+  "n_initial": 50,
+  "time_end": 150.0,
+  "integration_dt": 0.02,
+  "sample_dt": 0.2,
+  "integrator": "log_resource_rk4",
+  "root_seed": 261242,
+  "distribution": "independent Uniform(0, 1)",
+  "near_zero_threshold": 0.0001,
+  "persist_threshold": 0.05,
+  "cases": [
+    {
+      "label": "I_low",
+      "regime": "I",
+      "parameters": {
+        "T": 0.5,
+        "c": 0.1,
+        "d": 1.5,
+        "eps": 0.01
+      }
+    },
+    {
+      "label": "II_sub",
+      "regime": "II",
+      "parameters": {
+        "T": 0.5,
+        "c": 0.5,
+        "d": 1.5,
+        "eps": 0.05
+      }
+    },
+    {
+      "label": "III_sub",
+      "regime": "III",
+      "parameters": {
+        "T": 0.5,
+        "c": 0.5,
+        "d": 2.0,
+        "eps": 0.05
+      }
+    },
+    {
+      "label": "I_high",
+      "regime": "I",
+      "parameters": {
+        "T": 0.5,
+        "c": 0.1,
+        "d": 1.5,
+        "eps": 0.7
+      }
+    },
+    {
+      "label": "II_sup",
+      "regime": "II",
+      "parameters": {
+        "T": 0.5,
+        "c": 0.5,
+        "d": 1.5,
+        "eps": 0.25
+      }
+    },
+    {
+      "label": "III_sup",
+      "regime": "III",
+      "parameters": {
+        "T": 0.5,
+        "c": 0.5,
+        "d": 2.0,
+        "eps": 0.075
+      }
+    }
+  ],
+  "counts": [
+    {
+      "case": "I_low",
+      "regime": "I",
+      "c": 0.1,
+      "d": 1.5,
+      "eps": 0.01,
+      "n_initial": 50,
+      "n_persist_gt_0p05": 50,
+      "n_near_zero_lt_1e-4": 0,
+      "n_intermediate": 0
+    },
+    {
+      "case": "II_sub",
+      "regime": "II",
+      "c": 0.5,
+      "d": 1.5,
+      "eps": 0.05,
+      "n_initial": 50,
+      "n_persist_gt_0p05": 50,
+      "n_near_zero_lt_1e-4": 0,
+      "n_intermediate": 0
+    },
+    {
+      "case": "III_sub",
+      "regime": "III",
+      "c": 0.5,
+      "d": 2.0,
+      "eps": 0.05,
+      "n_initial": 50,
+      "n_persist_gt_0p05": 24,
+      "n_near_zero_lt_1e-4": 26,
+      "n_intermediate": 0
+    },
+    {
+      "case": "I_high",
+      "regime": "I",
+      "c": 0.1,
+      "d": 1.5,
+      "eps": 0.7,
+      "n_initial": 50,
+      "n_persist_gt_0p05": 50,
+      "n_near_zero_lt_1e-4": 0,
+      "n_intermediate": 0
+    },
+    {
+      "case": "II_sup",
+      "regime": "II",
+      "c": 0.5,
+      "d": 1.5,
+      "eps": 0.25,
+      "n_initial": 50,
+      "n_persist_gt_0p05": 0,
+      "n_near_zero_lt_1e-4": 0,
+      "n_intermediate": 50
+    },
+    {
+      "case": "III_sup",
+      "regime": "III",
+      "c": 0.5,
+      "d": 2.0,
+      "eps": 0.075,
+      "n_initial": 50,
+      "n_persist_gt_0p05": 0,
+      "n_near_zero_lt_1e-4": 33,
+      "n_intermediate": 17
+    }
+  ]
+}

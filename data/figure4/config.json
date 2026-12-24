@@ -1,0 +1,40 @@
+{
+  "map_grid": 100,
+  "basin_nt": 28,
+  "basin_neps": 34,
+  "benchmarks": {
+    "I": {
+      "c": 0.1,
+      "d": 1.5,
+      "eps_c": 1.0
+    },
+    "II": {
+      "c": 0.5,
+      "d": 1.5,
+      "eps_c": 0.2
+    },
+    "III": {
+      "c": 0.5,
+      "d": 2.0,
+      "eps_c": 0.06605,
+      "r_sn": 0.138371
+    },
+    "III_prime": {
+      "c": 0.5,
+      "d": 1.6,
+      "eps_c": 0.119572,
+      "r_sn": 0.096712
+    }
+  },
+  "ghost_scaling": {
+    "III_slope": -0.5009,
+    "III_C_ghost": 14.535,
+    "IIIp_slope": -0.49932,
+    "IIIp_C_ghost": 36.6055
+  },
+  "resilience_gain_IIIp": {
+    "max_gain_pct": 11.6,
+    "min_loss_pct": -18.16,
+    "positive_window_frac_pct": 57.7
+  }
+}

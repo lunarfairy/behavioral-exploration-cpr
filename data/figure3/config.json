@@ -1,0 +1,158 @@
+{
+  "field_grid": 121,
+  "basin_grid": 81,
+  "cases": [
+    {
+      "label": "I_low",
+      "regime": "I",
+      "parameters": {
+        "T": 0.5,
+        "c": 0.1,
+        "d": 1.5,
+        "eps": 0.01
+      },
+      "eps_c": 1.0,
+      "r_sn": 0.2,
+      "persist_basin_exact": 1.0,
+      "persist_basin_grid": 1.0,
+      "equilibria": [
+        {
+          "name": "E_0",
+          "R": 0.0,
+          "x": 0.5,
+          "stability": "unstable",
+          "eigenvalues": [
+            "-0.010000+0.000000j",
+            "0.100000+0.000000j"
+          ],
+          "residual": 0.0
+        },
+        {
+          "name": "E*",
+          "R": 0.489699,
+          "x": 0.706928,
+          "stability": "stable",
+          "eigenvalues": [
+            "-0.129492+0.232604j",
+            "-0.129492-0.232604j"
+          ],
+          "residual": 5.4507447633846585e-17
+        }
+      ]
+    },
+    {
+      "label": "II_sub",
+      "regime": "II",
+      "parameters": {
+        "T": 0.5,
+        "c": 0.5,
+        "d": 1.5,
+        "eps": 0.05
+      },
+      "eps_c": 0.2,
+      "r_sn": 0.0,
+      "persist_basin_exact": 1.0,
+      "persist_basin_grid": 1.0,
+      "equilibria": [
+        {
+          "name": "E_0",
+          "R": 0.0,
+          "x": 0.5,
+          "stability": "unstable",
+          "eigenvalues": [
+            "-0.050000+0.000000j",
+            "0.000000+0.000000j"
+          ],
+          "residual": 0.0
+        },
+        {
+          "name": "E*",
+          "R": 0.320961,
+          "x": 0.820961,
+          "stability": "stable",
+          "eigenvalues": [
+            "-0.140284+0.077154j",
+            "-0.140284-0.077154j"
+          ],
+          "residual": 2.0634356079922695e-17
+        }
+      ]
+    },
+    {
+      "label": "III_sub",
+      "regime": "III",
+      "parameters": {
+        "T": 0.5,
+        "c": 0.5,
+        "d": 2.0,
+        "eps": 0.05
+      },
+      "eps_c": 0.06605,
+      "r_sn": 0.138371,
+      "persist_basin_exact": 0.478046,
+      "persist_basin_grid": 0.477671,
+      "equilibria": [
+        {
+          "name": "E_0",
+          "R": 0.0,
+          "x": 0.5,
+          "stability": "stable",
+          "eigenvalues": [
+            "-0.050000+0.000000j",
+            "-0.125000+0.000000j"
+          ],
+          "residual": 0.0
+        },
+        {
+          "name": "E_-*",
+          "R": 0.059375,
+          "x": 0.70625,
+          "stability": "unstable",
+          "eigenvalues": [
+            "0.034217+0.000000j",
+            "-0.134409+0.000000j"
+          ],
+          "residual": 3.469446951953614e-18
+        },
+        {
+          "name": "E_+*",
+          "R": 0.247969,
+          "x": 0.831979,
+          "stability": "stable",
+          "eigenvalues": [
+            "-0.112039+0.000000j",
+            "-0.140785+0.000000j"
+          ],
+          "residual": 4.705728401112768e-17
+        }
+      ]
+    },
+    {
+      "label": "III_sup",
+      "regime": "III",
+      "parameters": {
+        "T": 0.5,
+        "c": 0.5,
+        "d": 2.0,
+        "eps": 0.075
+      },
+      "eps_c": 0.06605,
+      "r_sn": 0.138371,
+      "persist_basin_exact": 0.0,
+      "persist_basin_grid": 0.0,
+      "equilibria": [
+        {
+          "name": "E_0",
+          "R": 0.0,
+          "x": 0.5,
+          "stability": "stable",
+          "eigenvalues": [
+            "-0.075000+0.000000j",
+            "-0.125000+0.000000j"
+          ],
+          "residual": 0.0
+        }
+      ]
+    }
+  ]
+}
