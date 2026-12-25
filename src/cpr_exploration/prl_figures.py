@@ -427,7 +427,7 @@ def build_prl_fig3() -> None:
     ax_a.axhline(0.5, color="#666666", lw=0.80, ls=":", zorder=2)
 
     surv_specs = [
-        ("IIIp_T0p5_fixed", -1, r"III' fixed ($B=1.00$)", "#122A45", "o"),
+        ("IIIp_T0p5_fixed", -1, r"III' fixed ($B_\mu=1.00$)", "#122A45", "o"),
         ("IIIp_T0p2_unif",  -1, r"III' unif $T\!=\!0.2$ ($0.85$)", "#2C7589", "s"),
         ("IIIp_T0p5_unif",  -1, r"III' unif $T\!=\!0.5$ ($0.58$)", "#5AA09C", "^"),
         ("IIIp_T1p2_unif",  -1, r"III' unif $T\!=\!1.2$ ($0.44$)", "#D98A4E", "v"),
@@ -566,7 +566,7 @@ def build_prl_fig3() -> None:
     ax_c.set_yticks([0.0, 0.25, 0.50, 0.75, 1.0])
     ax_c.set_xlabel(r"Exploration rate $\varepsilon$")
     ax_c.set_ylabel(r"Collapse prob. $P_{\mathrm{coll}}$ ($t_{\mathrm{hor}}=300$)")
-    ax_c.set_title("Noisy tipping vs. ghost trapping", fontsize=6.9, fontweight="bold", pad=4.5)
+    ax_c.set_title("Noisy tipping versus ghost trapping", fontsize=6.9, fontweight="bold", pad=4.5)
     ax_c.legend(loc="lower right", bbox_to_anchor=(0.99, 0.01), fontsize=4.2, handlelength=1.1, labelspacing=0.12, frameon=True, facecolor="white", framealpha=0.90, edgecolor="none")
     _style_box(ax_c)
     _panel_tag(ax_c, "c", x_off=-0.21)
