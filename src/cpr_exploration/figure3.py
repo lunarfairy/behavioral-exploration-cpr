@@ -1,6 +1,6 @@
 """Figure 3: Phase-plane geometry, nullclines, separatrices, and basins of attraction.
 
-Strictly separates calculation from plotting following cpr-updown conventions:
+Strictly separates calculation from plotting:
   - compute_figure3_data(): computes vector fields, closed-form nullclines, verified
     equilibria (||F|| < 1e-12) with Jacobian eigenvalues, exact backward-integrated
     separatrix W^s(E_-^*), and independent grid basin verification

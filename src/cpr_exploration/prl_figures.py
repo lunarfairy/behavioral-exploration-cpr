@@ -1052,9 +1052,9 @@ def build_sm_fig6() -> None:
     ax_b.axhline(0.5, color="#777777", lw=0.75, ls=":", zorder=2)
     m_res = t_res <= 13.5
     conv_specs = [
-        ("IIIp_T0p2_unif", "#144A5B", r"III' $T=0.2$ ($B=0.855$)"),
-        ("IIIp_T0p5_unif", "#3C888D", r"III' $T=0.5$ ($B=0.580$)"),
-        ("IIIp_T1p2_unif", "#C75A44", r"III' $T=1.2$ ($B=0.438$)"),
+        ("IIIp_T0p2_unif", "#144A5B", r"III' $T=0.2$ ($B_\mu=0.855$)"),
+        ("IIIp_T0p5_unif", "#3C888D", r"III' $T=0.5$ ($B_\mu=0.580$)"),
+        ("IIIp_T1p2_unif", "#C75A44", r"III' $T=1.2$ ($B_\mu=0.438$)"),
     ]
     n_lss = [(0, ":"), (1, "--"), (2, "-")]
     for key, col, lbl in conv_specs:
@@ -1143,7 +1143,7 @@ def build_sm_fig6() -> None:
     ax_d.set_ylim(1.1, 48.0)
     ax_d.set_xlabel(r"Rescaled control $z$ ($N=800$, Regime III)")
     ax_d.set_ylabel(r"Rescaled time $\langle\tau\rangle/\lambda_t(N)$")
-    ax_d.set_title("Paired-trajectory cutoff & IC sensitivity", fontsize=7.1, fontweight="bold", pad=4.5)
+    ax_d.set_title("Paired-trajectory cutoff and IC sensitivity", fontsize=7.1, fontweight="bold", pad=4.5)
     ax_d.legend(loc="upper right", fontsize=4.85, frameon=True, facecolor="white", framealpha=0.92, edgecolor="none")
     _style_box(ax_d)
     _panel_tag(ax_d, "d", x_off=-0.16)

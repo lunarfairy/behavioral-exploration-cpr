@@ -15,7 +15,7 @@ def _bounded_state(y: np.ndarray) -> np.ndarray:
 
 
 def ode_trajectory(p: Parameters, time: np.ndarray, y0: np.ndarray) -> np.ndarray:
-    """High-accuracy DOP853 trajectory matching cpr-updown conventions."""
+    """High-accuracy DOP853 trajectory integration."""
     solution = solve_ivp(
         lambda t, y: rhs(t, y, p),
         (float(time[0]), float(time[-1])),

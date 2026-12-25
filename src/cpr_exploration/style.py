@@ -1,4 +1,4 @@
-"""Publication styling and four-format export conventions aligned with cpr-updown."""
+"""Publication styling and multi-format figure export helpers."""
 from __future__ import annotations
 
 from pathlib import Path
@@ -8,7 +8,7 @@ import matplotlib as mpl
 
 MM_TO_INCH = 1.0 / 25.4
 
-# cpr-updown signature muted Morandi scientific palette
+# Muted scientific color palette
 RESOURCE_COLOR = "#173F67"       # Deep steel blue (Resource R)
 RESOURCE_MEAN = "#3B6E8F"        # Mid steel blue (ABM mean / secondary R)
 COOPERATION_COLOR = "#9E4747"    # Muted brick red (Cooperation x)

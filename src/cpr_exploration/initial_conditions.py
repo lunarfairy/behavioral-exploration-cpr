@@ -1,4 +1,4 @@
-"""Shared initial-condition sampling aligned with cpr-updown conventions."""
+"""Shared initial-condition sampling utilities."""
 from __future__ import annotations
 
 import numpy as np

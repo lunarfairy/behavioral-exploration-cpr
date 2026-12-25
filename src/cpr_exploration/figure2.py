@@ -1,6 +1,6 @@
 """Figure 2: Initial-condition dependence of ODE trajectories across the 6 Figure 1 cases.
 
-Strictly separates calculation from plotting following cpr-updown conventions:
+Strictly separates calculation from plotting:
   - compute_figure2_data(): integrates 50 shared Uniform(0,1) initial states with
     underflow-safe log-resource RK4 and saves CSV/NPZ/JSON source data
   - build_figure2() / plot_figure2(): reads cached NPZ only and exports 4 formats

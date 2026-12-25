@@ -1,6 +1,6 @@
 """Figure 1: Macroscopic ODE vs. finite-population ABM across Regimes I–III.
 
-Calculation and plotting are strictly decoupled following cpr-updown conventions:
+Calculation and plotting are strictly decoupled:
   - compute_figure1_data(): runs ODE + ABM ensemble and writes NPZ, CSV, config.json
   - build_figure1() / plot_figure1(): loads cached Source Data only and exports 4 formats
 """
@@ -186,7 +186,7 @@ def _draw_subpanel(ax, time: np.ndarray, ode_col: np.ndarray, runs_col: np.ndarr
 
 
 def build_figure1(data: dict[str, dict[str, np.ndarray]]) -> plt.Figure:
-    """Build Figure 1 in exact cpr-updown 180 mm x 134 mm minimalist 2x3 double-box style."""
+    """Build Figure 1 in 180 mm x 134 mm minimalist 2x3 double-box style."""
     apply_publication_style(font_size=7.0)
     fig = plt.figure(figsize=(180.0 * MM_TO_INCH, 134.0 * MM_TO_INCH))
     outer = fig.add_gridspec(
@@ -276,7 +276,7 @@ def build_figure1(data: dict[str, dict[str, np.ndarray]]) -> plt.Figure:
         fig.text(cx, 0.962, h1, ha="center", va="center", fontsize=7.6, fontweight="bold", color="#111111")
         fig.text(cx, 0.930, h2, ha="center", va="center", fontsize=7.0, color="#333333")
 
-    # Symmetric 2x3 bottom legend matching cpr-updown Figure1.png
+    # Symmetric 2x3 bottom legend
     handles = [
         Line2D([0], [0], color=RESOURCE_COLOR, lw=1.45, ls="-", label="Resource ODE"),
         Line2D([0], [0], color=COOPERATION_COLOR, lw=1.45, ls="-", label="Cooperation ODE"),

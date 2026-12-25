@@ -122,7 +122,7 @@ def simulate_abm_ensemble(
     sample_dt: float = 0.1,
     seed: int = 0,
 ) -> dict[str, np.ndarray]:
-    """Run an independent ABM ensemble using SeedSequence.spawn, matching cpr-updown."""
+    """Run an independent ABM ensemble using SeedSequence.spawn."""
     children = np.random.SeedSequence(seed).spawn(repeats)
     run_seeds = np.array(
         [int(child.generate_state(1, dtype=np.uint32)[0]) for child in children],
